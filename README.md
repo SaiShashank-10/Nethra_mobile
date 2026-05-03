@@ -4,7 +4,7 @@
   <p><strong>Smart agriculture platform UI built with Flutter.</strong></p>
   <p>
     <img alt="Flutter" src="https://img.shields.io/badge/Flutter-UI-02569B?logo=flutter&logoColor=white" />
-    <img alt="Dart" src="https://img.shields.io/badge/Dart-%5E3.6.2-0175C2?logo=dart&logoColor=white" />
+    <img alt="Dart" src="https://img.shields.io/badge/Dart-3.6.2%2B-0175C2?logo=dart&logoColor=white" />
     <img alt="Platforms" src="https://img.shields.io/badge/Platforms-Android%20%7C%20iOS%20%7C%20Web%20%7C%20Windows%20%7C%20macOS%20%7C%20Linux-0A140F?logo=flutter&logoColor=white" />
   </p>
   <p>
@@ -35,7 +35,7 @@ Nethra is a modern Flutter landing experience for a smart farming platform. The 
 
 ## Tech Stack
 - **Flutter** (Material UI)
-- **Dart** SDK ^3.6.2
+- **Dart** SDK 3.6.2+
 - **Google Fonts** for typography
 - **CustomPainter** animations for background effects
 
@@ -55,7 +55,7 @@ test/              # Flutter tests
 ## Getting Started
 ### Prerequisites
 - Flutter SDK (latest stable)
-- Dart SDK compatible with ^3.6.2
+- Dart SDK 3.6.2+ (via Flutter)
 
 ### Run locally
 ```bash
@@ -75,4 +75,4 @@ flutter test
 ```
 
 ## License
-No license file is currently provided in this repository.
+No license is specified yet (no LICENSE file found).
